@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SARP 慈善计划 | SRfoAT & Roadside Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: #2a9146;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background: #1e7035;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 25px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            background: #155724;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #2a9146;
+            margin-bottom: 20px;
+            border-left: 5px solid #2a9146;
+            padding-left: 12px;
+        }
+        p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        .card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+        .green-box {
+            background: #e6f4ea;
+            border-left: 4px solid #2a9146;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+        .chart-box {
+            background: #f1f9f5;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 10px 0;
+        }
+        /* 合作机构样式 */
+        .partner-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: #f1f9f5;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .partner-title {
+            font-size: 24px;
+            color: #2a9146;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        .partner-box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .partner-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            color: #2a9146;
+            border: 2px solid #2a9146;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            font-size: 15px;
+        }
+        .partner-btn:hover {
+            background: #2a9146;
+            color: white;
+        }
+        .partner-btn i {
+            font-size: 18px;
+        }
+        footer {
+            background: #1e7035;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 30px;
+        }
+    </style>
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>SARP 慈善计划</h1>
+    <p>SRfoAT (Scottrust for Article) AND Roadside Project</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#intro">计划介绍</a></li>
+        <li><a href="#condition">参与条件</a></li>
+        <li><a href="#area">可参加地区</a></li>
+        <li><a href="#money">善款流向</a></li>
+        <li><a href="#join">参与方式</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#result">成果展示</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <!-- 合作机构跳转区 -->
+    <div class="partner-section">
+        <div class="partner-title">🤝 我们的合作机构（正规书籍慈善组织）</div>
+        <div class="partner-box">
+            <a href="https://www.scottishbooktrust.com" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-book-open"></i> Scottish Book Trust
+            </a>
+            <a href="https://firstbook.org" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-child-reaching"></i> First Book
+            </a>
+            <a href="https://www.oxfam.org.uk" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-hand-holding-heart"></i> Oxfam 乐施会
+            </a>
+            <a href="https://www.worldbookday.com" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-globe"></i> World Book Day
+            </a>
+            <a href="https://www.naradafoundation.org" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-library"></i> 南都公益基金会
+            </a>
+            <a href="https://www.taofenfoundation.com" target="_blank" class="partner-btn">
+                <i class="fa-solid fa-award"></i> 韬奋基金会
+            </a>
+        </div>
+    </div>
+
+    <!-- 1 计划介绍 -->
+    <section id="intro">
+        <h2>计划介绍</h2>
+        <p>SARP 慈善计划，全称为 SRfoAT (Scottrust for Article) AND Roadside Project，是一项面向全球贫困群体的公益助学项目。</p>
+        <p>本计划致力于帮助那些因家庭贫困、经济困难、失去经济来源或身处困境而无法正常获得书籍、接受基础文化教育的人群，通过捐赠书籍、提供学习物资、搭建简易阅读渠道等方式，让每一个渴望学习的人都能拥有阅读与成长的机会。</p>
+        <p>我们相信，知识可以改变命运，教育能够打破贫困循环。SARP 计划不收取任何费用，所有资源均来自社会爱心捐赠，并以公开、透明的方式用于真正需要帮助的人。</p>
+    </section>
+
+    <!-- 2 参与条件 -->
+    <section id="condition">
+        <h2>参与条件</h2>
+        <div class="green-box">
+            <p><strong>一、家庭或个人总资产不超过 2 万元</strong></p>
+            <p>申请人家庭全部可统计资产（含房产、车辆、存款、有价物品等）合计不超过 2 万元人民币或等值外币。需提供真实有效的资产证明、收入证明、生活困难证明等材料，用于审核。</p>
+        </div>
+        <div class="green-box">
+            <p><strong>二、已破产且无稳定经济来源</strong></p>
+            <p>申请人因企业破产、个人破产等原因失去稳定收入，生活陷入困难，无法承担基本学习费用。需提供官方破产证明、失业证明、无收入证明等相关材料，确保信息真实有效。</p>
+        </div>
+        <p>以上两项条件满足其一即可申请，但必须提供<strong>充分、真实、可核查</strong>的证明材料，严禁虚假申报。</p>
+    </section>
+
+    <!-- 3 可参加地区 -->
+    <section id="area">
+        <h2>可参加地区</h2>
+        <p>SARP 慈善计划面向<strong>全球大多数国家和地区开放</strong>，只要当地社会环境相对稳定、能够保障物资安全送达，均可申请。</p>
+        <p>以下情况<strong>暂不开放</strong>：</p>
+        <ul style="margin-left:20px;line-height:1.8;">
+            <li>处于战争、武装冲突、长期动乱的战乱地区</li>
+            <li>极端危险、无法保障人员与物资安全的地区</li>
+            <li>法律或政策禁止外部公益物资进入的特殊区域</li>
+        </ul>
+        <p>除上述限制外，亚洲、非洲、欧洲、美洲、大洋洲等大部分国家与地区的困难群体均可参与本计划。</p>
+    </section>
+
+    <!-- 4 善款流向 -->
+    <section id="money">
+        <h2>善款流向</h2>
+        <div class="chart-box">
+            <p><strong>📊 善款使用可视化（年度支出均不低于 120 万美元）</strong></p>
+        </div>
+        <div class="card">
+            <p><strong>书籍采购：</strong>每年投入不低于 120 万美元，累计发放书籍不低于 43.8 万本，覆盖小学、中学、成人基础阅读材料。</p>
+        </div>
+        <div class="card">
+            <p><strong>物资发放：</strong>包括书包、文具、阅读灯、简易书架等学习用品，定向流向教育资源匮乏的国家与地区，重点覆盖儿童、青少年、贫困家庭、无收入人群。</p>
+        </div>
+        <div class="card">
+            <p><strong>流向地区：</strong>非洲基础教育薄弱国家、亚洲偏远山区、南美洲贫困社区、欧洲低收入移民群体等。</p>
+        </div>
+        <p>所有支出定期公示，接受社会监督，确保每一笔善款都用在最需要的地方。</p>
+    </section>
+
+    <!-- 5 参与方式 -->
+    <section id="join">
+        <h2>参与方式（行动指南）</h2>
+        <p>1. 准备好个人或家庭困难证明、资产证明、身份证明等材料</p>
+        <p>2. 通过官方渠道提交申请，填写真实信息</p>
+        <p>3. 等待工作人员审核，审核期间保持联系方式畅通</p>
+        <p>4. 审核通过后，根据安排接收书籍与学习物资</p>
+        <p>5. 如为爱心人士，可通过捐赠、志愿协助、宣传推广等方式支持本计划</p>
+    </section>
+
+    <!-- 6 最新动态 -->
+    <section id="news">
+        <h2>最新动态</h2>
+        <div class="card">
+            <p><strong>【新闻】SARP 计划新一轮书籍捐赠正式启动</strong><br>
+            覆盖全球 10 余个国家，为超过 5 万名儿童提供免费书籍。</p>
+        </div>
+        <div class="card">
+            <p><strong>【故事】一位受助少年通过阅读改变人生</strong><br>
+            来自偏远地区的孩子，在获得书籍后努力学习，成功获得继续深造机会。</p>
+        </div>
+        <div class="card">
+            <p><strong>【公告】2026 年度善款使用报告已公示</strong></p>
+        </div>
+    </section>
+
+    <!-- 7 成果展示 -->
+    <section id="result">
+        <h2>成果展示</h2>
+        <div class="chart-box">
+            <p><strong>📈 数据成果可视化</strong></p>
+        </div>
+        <p>✅ 累计发放书籍：超过 43.8 万本</p>
+        <p>✅ 累计投入善款：超过 120 万美元</p>
+        <p>✅ 覆盖国家与地区：30+</p>
+        <p>✅ 帮助困难人群：10 万人+</p>
+        <p>✅ 建设简易阅读点：数百个</p>
+        <br>
+        <p><strong>感谢每一位爱心人士与捐赠者的支持，让知识的光芒照亮更多角落。</strong></p>
+        <p>感谢所有志愿者、合作伙伴与受助者的信任与陪伴。</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>SARP 慈善计划 | SRfoAT & Roadside Project © 2026 公益公开透明</p>
+</footer>
+
+</body>
+</html>
